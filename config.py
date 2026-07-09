@@ -1,0 +1,1 @@
+SECRET_KEY = "ecommerce_secret_key"
